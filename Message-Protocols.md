@@ -4,6 +4,9 @@
 ###  Heartbeat Echo - 2
   Acknowledge that node is live.
 
+###  Organizer Request - 6
+  Request for status of organizer.
+
 ###  Data - 10
   All forms of data such as problems, submissions, tasks and results.
 
